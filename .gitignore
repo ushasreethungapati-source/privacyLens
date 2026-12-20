@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite3
+*.sqlite
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+temp/
+uploads/
+
+# System files
+.DS_Store
+Thumbs.db

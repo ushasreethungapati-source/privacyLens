@@ -1,0 +1,26 @@
+VENDOR ONBOARDING & KYC VERIFICATION FORM (FICTIONAL TEST DATA)
+================================================================
+
+NOTICE: All details in this document are completely fictional and generated
+solely for testing PrivacyLens.
+
+1. APPLICANT INFORMATION
+Full Name       : Aarav Mehta
+Email Address   : aarav.mehta.demo@example.com
+Mobile Number   : +91 98765 43210
+Alternate Phone : 9123456789
+City / Location : Bengaluru, Karnataka, India
+
+2. IDENTITY VERIFICATION
+PAN Number      : ABCDE1234F
+Aadhaar Number  : 2345 6789 0123
+
+3. BANKING & PAYOUT DETAILS
+Bank Name       : Example National Bank (Demo Branch)
+Account Holder  : Aarav Mehta
+Account Number  : 123456789012345
+IFSC Code       : SBIN0001234
+
+4. ADDITIONAL NOTES
+Please send payment confirmation updates to billing.test@example.org.
+Emergency contact project code: DEV-2027-ALPHA.
